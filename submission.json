@@ -1,0 +1,7 @@
+{
+  "prompt": "A powerful symbolic image of Earth wrapped in thick black smoke that tightens like a noose around the planet. The smoke originates from countless small industrial chimneys forming a dense suffocating atmosphere. The lower half of the image is darker and heavily polluted, while the upper half shows faint fading blue sky. No charts, no text, no labels. Strong emotional contrast, cinematic lighting, minimal composition, metaphor for rising global CO2 emissions and suffocation.",
+  "model": "DALL·E 3",
+  "dataset_name": "Global Carbon Emissions Dataset",
+  "dataset_url": "https://ourworldindata.org/co2-emissions",
+  "insight": "Global CO2 emissions have steadily increased, creating a suffocating effect on the planet."
+}
